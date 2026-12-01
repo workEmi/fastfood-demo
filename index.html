@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Plan Bocado: hamburguesas smash, hot dogs, alitas y más. Explora el menú y arma un pedido en esta demo ficticia de comida rápida.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Plan Bocado — Puro antojo.">
+  <meta property="og:description" content="Comida rápida, hecha para antojar. Explora nuestro menú y prueba el pedido demo.">
+  <meta property="og:image" content="./assets/burger.webp">
+  <meta name="theme-color" content="#171411">
+  <title>Plan Bocado — Puro antojo.</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./theme.js"></script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M13.6 1 3.5 14h7l-1 9 11-13h-7.3L13.6 1Z"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l2 13H3L5 8Zm4 2V6a3 3 0 0 1 6 0v4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 15a8.4 8.4 0 0 1-11-11 8.5 8.5 0 1 0 11 11Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  </svg>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#inicio"><span class="brand-icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg></span><span>PLAN<span class="brand-accent">BOCADO</span><small>COMIDA CALLEJERA</small></span></a>
+      <nav class="main-nav" id="navegacion" aria-label="Navegación principal">
+        <a href="#menu">Menú</a><a href="#promos">Promos</a><a href="#entrega">Entrega</a><a href="#ubicacion">Ubicación</a>
+      </nav>
+      <div class="header-actions">
+        <span class="demo-chip">Demo</span>
+        <button type="button" class="icon-button" id="theme-toggle" aria-label="Cambiar tema"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg></button>
+        <button type="button" class="button cart-trigger" id="cart-trigger" aria-label="Ver pedido: 0 artículos"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg><span class="cart-word">Pedido</span><span id="cart-count">0</span></button>
+        <button type="button" class="icon-button nav-trigger" id="nav-toggle" aria-label="Abrir navegación" aria-controls="navegacion" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-kicker"><span></span> COMIDA CALLEJERA <b> / </b> CDMX <small class="demo-chip mobile-demo">Demo</small></p>
+          <h1 id="hero-title">PURO<br><em>ANTOJO.</em></h1>
+          <p class="hero-description">Smash burgers con costra doradita, alitas que pican rico y papas hasta el fondo de la bolsa. Ese es el plan.</p>
+          <div class="hero-actions">
+            <a class="button" href="#menu">Explorar el menú <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="button secondary" href="#promos">Ver promos</a>
+          </div>
+          <div class="hero-meta"><span class="open-badge" id="open-badge"><span class="dot"></span><span id="open-label">Consulta el horario</span></span><a href="#ubicacion">Horario CDMX</a></div>
+        </div>
+        <figure class="hero-photo">
+          <img src="./assets/burger.webp" width="1280" height="1063" alt="Hamburguesa con queso fundido y pan dorado" fetchpriority="high">
+          <div class="photo-index" aria-hidden="true">PB <span>✦</span> 001</div>
+          <div class="photo-sticker" aria-hidden="true">★<br>DE LA<br>CASA</div>
+          <figcaption><div><span>LA FAVORITA</span><strong>Doble Bocado</strong></div><button type="button" class="feature-price" data-product="doble" aria-label="Personalizar Doble Bocado por 149 pesos">$149 <span aria-hidden="true">↗</span></button></figcaption>
+        </figure>
+      </div>
+    </section>
+    <div class="category-band" aria-hidden="true"><div class="wrap band-row"><span>SMASH BURGERS</span><b>✦</b><span>HOT DOGS</span><b>✦</b><span>ALITAS</span><b>✦</b><span>PAPAS</span><b>✦</b><span>POSTRES</span></div></div>
+
+    <section class="section wrap" id="menu" aria-labelledby="menu-title">
+      <div class="section-head reveal">
+        <div><p class="eyebrow"><span></span> 01 / EL MENÚ</p><h2 id="menu-title">¿QUÉ SE TE ANTOJA?</h2><p>De la plancha a tu mesa. Elige, agrega extras y hazlo a tu manera.</p></div>
+        <label class="search"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="sr-only">Buscar en el menú</span><input type="search" id="menu-search" placeholder="Busca tu antojo…"></label>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filtrar por categoría"></div>
+      <p class="sr-only" id="results-summary" role="status"></p>
+      <div class="product-grid" id="product-grid"></div>
+      <noscript><p>Activa JavaScript para explorar el menú y armar un pedido de muestra.</p></noscript>
+    </section>
+
+    <section class="section shaded" id="promos" aria-labelledby="promos-title">
+      <div class="wrap">
+        <div class="section-head reveal"><div><p class="eyebrow"><span></span> 02 / MÁS POR MENOS</p><h2 id="promos-title">COMBOS Y PROMOS</h2><p>Un plan para ti y otro para compartir.</p></div><p class="promo-day" id="promo-day">Promos del día · CDMX</p></div>
+        <div class="promo-grid" id="promo-grid"></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="entrega" aria-labelledby="entrega-title">
+      <div class="section-head reveal"><div><p class="eyebrow"><span></span> 03 / DEL ANTOJO AL BOCADO</p><h2 id="entrega-title">PIDE EN TRES PASOS</h2><p>Sin cuentas ni descargas, directo desde el menú.</p></div></div>
+      <ol class="steps reveal">
+        <li><span>01</span><h3>Arma tu pedido</h3><p>Elige tus favoritos y personalízalos con extras.</p></li>
+        <li><span>02</span><h3>Escoge cómo recibirlo</h3><p>Recoge en mostrador o agrega una dirección para envío.</p></li>
+        <li><span>03</span><h3>Prepara el mensaje</h3><p>Revisa el total y prueba el enlace de WhatsApp de la demo.</p></li>
+      </ol>
+      <div class="delivery-strip"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Zona de entrega de ejemplo</strong><p>Roma Norte, Roma Sur, Condesa e Hipódromo. Envío fijo de $39 MXN; recoger no tiene costo.</p></div></div>
+    </section>
+
+    <section class="section shaded" aria-labelledby="reviews-title">
+      <div class="wrap"><div class="section-head reveal"><div><p class="eyebrow"><span></span> 04 / SE CORRE LA VOZ</p><h2 id="reviews-title">LO QUE DIRÍA LA BANDA</h2><p>Reseñas de ejemplo; no corresponden a clientes reales.</p></div></div>
+        <div class="reviews reveal">
+          <figure><span class="stars" aria-label="5 de 5 estrellas" role="img">★★★★★</span><blockquote>“La orillita crujiente de la smash está buenísima. Las papas ni llegaron a la mesa.”</blockquote><figcaption>— Vale M. · Ejemplo</figcaption></figure>
+          <figure><span class="stars" aria-label="5 de 5 estrellas" role="img">★★★★★</span><blockquote>“Las alitas sí pican y el ranch hace el paro. El combo es ideal para compartir.”</blockquote><figcaption>— Fer R. · Ejemplo</figcaption></figure>
+          <figure><span class="stars" aria-label="5 de 5 estrellas" role="img">★★★★★</span><blockquote>“Pedí la veggie con jalapeños. Quedó justo como la quería.”</blockquote><figcaption>— Dani C. · Ejemplo</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="gallery-title">
+      <div class="section-head reveal"><div><p class="eyebrow"><span></span> 05 / DESDE LA COCINA</p><h2 id="gallery-title">PRIMERO COMES CON LOS OJOS</h2></div></div>
+      <div class="gallery reveal">
+        <figure><img src="./assets/combo.webp" alt="Dos hamburguesas servidas en tabla" width="720" height="900" loading="lazy"><figcaption>01 / PARA COMPARTIR</figcaption></figure>
+        <figure><img src="./assets/alitas.webp" alt="Alitas glaseadas con salsa para acompañar" width="720" height="490" loading="lazy"><figcaption>02 / BAÑADAS EN SALSA</figcaption></figure>
+        <figure><img src="./assets/postre.webp" alt="Postre helado de chocolate en vaso" width="720" height="1281" loading="lazy"><figcaption>03 / EL FINAL DULCE</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section shaded" id="ubicacion" aria-labelledby="location-title">
+      <div class="wrap">
+        <div class="section-head reveal"><div><p class="eyebrow"><span></span> 06 / CAE AL BARRIO</p><h2 id="location-title">NOS UBICAMOS EN LA ROMA</h2><p>Colonia Roma Norte, Ciudad de México · Ubicación ilustrativa, sin local físico.</p></div></div>
+        <div class="location-grid">
+          <div class="location-card">
+            <h3>Horarios de ejemplo</h3>
+            <dl class="hours"><div><dt>Lunes a jueves</dt><dd>13:00–22:00</dd></div><div><dt>Viernes y sábado</dt><dd>13:00–23:00</dd></div><div><dt>Domingo</dt><dd>13:00–21:00</dd></div></dl>
+            <a href="https://www.openstreetmap.org/?mlat=19.4186&amp;mlon=-99.1630#map=15/19.4186/-99.1630" target="_blank" rel="noopener noreferrer">Ver zona en OpenStreetMap <span aria-hidden="true">↗</span></a>
+          </div>
+          <iframe class="map" title="Mapa ilustrativo de Roma Norte, Ciudad de México" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-99.1730%2C19.4116%2C-99.1530%2C19.4256&amp;layer=mapnik&amp;marker=19.4186%2C-99.1630"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap faq-grid" aria-labelledby="faq-title">
+      <div class="reveal"><p class="eyebrow"><span></span> 07 / LO BUENO ES PREGUNTAR</p><h2 id="faq-title">PREGUNTAS FRECUENTES</h2></div>
+      <div class="faq reveal">
+        <details><summary>¿Este restaurante existe?</summary><p>No. Plan Bocado es una demo ficticia para mostrar el sitio y el flujo de pedido. No hay ventas, pagos ni entregas reales.</p></details>
+        <details><summary>¿Hay opciones vegetarianas?</summary><p>Sí, en el menú de ejemplo encontrarás la Verde Bocado y las Papas de la Casa. Si adaptas esta demo a un negocio real, confirma con el local los alérgenos y el uso compartido de equipos.</p></details>
+        <details><summary>¿Cuánto cuesta el envío?</summary><p>El envío simulado cuesta $39 MXN en Roma Norte, Roma Sur, Condesa e Hipódromo. Recoger no tiene costo adicional.</p></details>
+        <details><summary>¿Cómo funciona el pedido de muestra?</summary><p>Arma tu carrito, elige entrega o recoger y revisa el mensaje de WhatsApp. El número es un marcador de posición y no corresponde a un negocio. Usa datos ficticios.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div><a class="brand" href="#inicio"><span class="brand-icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg></span><span>PLAN<span class="brand-accent">BOCADO</span><small>COMIDA CALLEJERA</small></span></a><p>Mucho antojo. Cero pedidos reales.</p></div>
+      <div><strong>El plan</strong><a href="#menu">Menú</a><a href="#promos">Promos</a><a href="#ubicacion">Horario y ubicación</a></div>
+      <div><strong>Redes · enlaces de muestra</strong><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok ↗</a></div>
+    </div>
+    <div class="wrap footer-bottom"><span>Plan Bocado · Restaurante ficticio · Precios en MXN</span><a href="#inicio">Volver arriba ↑</a></div>
+  </footer>
+
+  <dialog id="product-dialog" class="modal" aria-labelledby="product-title">
+    <form id="product-form">
+      <div class="dialog-header"><div><p class="eyebrow"><span></span> HAZLO A TU MANERA</p><h2 id="product-title"></h2></div><button class="icon-button" type="button" data-close aria-label="Cerrar personalización"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+      <p id="product-description"></p>
+      <fieldset class="extra-set"><legend>Extras opcionales</legend><div id="product-extras"></div></fieldset>
+      <button class="button wide" id="product-add" type="submit">Agregar al pedido</button>
+    </form>
+  </dialog>
+
+  <dialog id="cart-dialog" class="drawer" aria-labelledby="cart-title">
+    <div class="dialog-header"><div><p class="eyebrow"><span></span> EL ÚLTIMO PASO</p><h2 id="cart-title">TU PEDIDO</h2></div><button type="button" class="icon-button" data-close aria-label="Cerrar pedido"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <div id="cart-lines"></div>
+    <form id="checkout">
+      <fieldset class="method">
+        <legend>¿Cómo lo quieres recibir?</legend>
+        <label><input type="radio" name="mode" value="recoger" checked> Recoger · gratis</label>
+        <label><input type="radio" name="mode" value="envio"> Envío · $39</label>
+      </fieldset>
+      <label id="address-field" hidden>Dirección de ejemplo<input name="address" type="text" maxlength="180" placeholder="Calle, número, colonia y referencia" disabled></label>
+      <label>Notas para el pedido<textarea name="notes" rows="2" maxlength="180" placeholder="Ej. salsa aparte"></textarea></label>
+      <dl class="totals"><div><dt>Subtotal</dt><dd id="subtotal"></dd></div><div><dt>Envío</dt><dd id="shipping"></dd></div><div><dt>Total (MXN)</dt><dd id="total"></dd></div></dl>
+      <p class="demo-note">Simulación: usa datos ficticios. El enlace usa el número de muestra +52 00 0000 0000. No se enviará un pedido real.</p>
+      <button type="submit" class="button wide">Preparar enlace de WhatsApp <span aria-hidden="true">↗</span></button>
+      <div class="order-preview" id="order-preview" hidden>
+        <label for="order-message">Mensaje de muestra</label>
+        <textarea id="order-message" readonly rows="5"></textarea>
+        <a id="whatsapp-link" class="button secondary wide" target="_blank" rel="noopener noreferrer">Abrir WhatsApp demo ↗</a>
+      </div>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-atomic="true"></div>
+</body>
+</html>
