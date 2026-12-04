@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="./styles.css">
   <script src="./theme.js"></script>
   <script type="module" src="./app.js"></script>
+  <script type="module">if (new URLSearchParams(location.search).has("negocio")) import("../demo-personalized.js");</script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -31,7 +32,7 @@
   </svg>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="#inicio"><span class="brand-icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg></span><span>PLAN<span class="brand-accent">BOCADO</span><small>COMIDA CALLEJERA</small></span></a>
+      <a class="brand" href="#inicio"><span class="brand-icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg></span><span data-demo-business>PLAN<span class="brand-accent">BOCADO</span><small>COMIDA CALLEJERA</small></span></a>
       <nav class="main-nav" id="navegacion" aria-label="Navegación principal">
         <a href="#menu">Menú</a><a href="#promos">Promos</a><a href="#entrega">Entrega</a><a href="#ubicacion">Ubicación</a>
       </nav>
@@ -139,11 +140,11 @@
   </main>
   <footer class="footer">
     <div class="wrap footer-grid">
-      <div><a class="brand" href="#inicio"><span class="brand-icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg></span><span>PLAN<span class="brand-accent">BOCADO</span><small>COMIDA CALLEJERA</small></span></a><p>Mucho antojo. Cero pedidos reales.</p></div>
+      <div><a class="brand" href="#inicio"><span class="brand-icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg></span><span data-demo-business>PLAN<span class="brand-accent">BOCADO</span><small>COMIDA CALLEJERA</small></span></a><p>Mucho antojo. Cero pedidos reales.</p></div>
       <div><strong>El plan</strong><a href="#menu">Menú</a><a href="#promos">Promos</a><a href="#ubicacion">Horario y ubicación</a></div>
       <div><strong>Redes · enlaces de muestra</strong><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok ↗</a></div>
     </div>
-    <div class="wrap footer-bottom"><span>Plan Bocado · Restaurante ficticio · Precios en MXN</span><a href="#inicio">Volver arriba ↑</a></div>
+    <div class="wrap footer-bottom"><span><span data-demo-business>Plan Bocado</span> · Restaurante ficticio · Precios en MXN</span><a href="#inicio">Volver arriba ↑</a></div>
   </footer>
 
   <dialog id="product-dialog" class="modal" aria-labelledby="product-title">
